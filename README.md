@@ -44,6 +44,7 @@
 - [Iconify](https://iconify.design) - Framework providing over 100,000 open-source vector icons from many sets.
 - [Khatly.com](https://khatly.com) - Arabic calligraphy generator with full diacritics and multiple traditional typefaces.
 - [Lucide](https://lucide.dev) - Open-source icon set with a consistent stroke style.
+- [Offline GIF Editor](https://offlinegifeditor.com/) - 100% browser-local GIF, WebP, and APNG editor with 35+ tools, zero server uploads, zero watermarks, and no signup.
 - [Penpot](https://penpot.app) - Open-source design and prototyping platform for teams.
 - [Realtime Colors](https://realtimecolors.com) - Preview of color palettes and typography on a live sample layout.
 - [Tailwind UI Colors](https://uicolors.app) - Generator for Tailwind CSS color scales from a single hex value.
