@@ -19,6 +19,7 @@
 - [Arabizi.io](https://arabizi.io) — Free, browser-based Arabic keyboard with real-time phonetic transliteration. Instantly converts Latin-script (Arabizi numbers/letters) into Arabic characters entirely client-side.
 - [Codeshot.io](https://codeshot.io) — Turn code, logs, and terminal sessions into beautiful, syntax-highlighted pictures. Supports 18+ programming languages, custom themes, premium fonts, and high-res PNG/SVG export with zero watermarks.
 - [DBDiagram.io](https://dbdiagram.io) - Tool for drawing database entity-relationship diagrams from a text syntax.
+- [Tempmo](https://tempmo.com/) - Free disposable temporary email inbox with zero signup, automatic 24-hour expiration, keyless REST API, and Remote MCP server for developers and QA testing.
 - [Decoder.tools](https://decoder.tools) - A developer decoding and parsing suite featuring 90 tools with structured field-level readouts. Effortlessly inspect and decode Base64, JWTs, hex strings, URLs, classical ciphers, X.509 certificates, network packet headers, and structured IDs.
 - [DevToys](https://devtoys.app) - Offline desktop toolbox with encoders, formatters, and generators for developers.
 - [Encrypt.tools](https://encrypt.tools) - A cryptography toolkit featuring 62 utilities spanning AES-256, RSA/ECC, and Ed25519 key generation. Easily compute SHA and BLAKE hashes, inspect JSON Web Tokens, and experiment with classical ciphers in a streamlined interface.
