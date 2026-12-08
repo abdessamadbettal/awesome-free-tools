@@ -40,6 +40,7 @@
 - [Coolors](https://coolors.co) - Color palette generator with quick iteration and export.
 - [Favicon.tools](https://favicon.tools) - An all-in-one favicon suite to generate a full icon set from any image, emoji, or text. Easily convert existing logos into production-ready formats and audit what live websites serve across different devices with a live preview.
 - [Fontsource](https://fontsource.org) - Open-source web fonts packaged as npm modules for self-hosting.
+- [FrameSprite](https://www.framesprite.com/tools/sprite-sheet) - Free, browser-local Sprite Sheet Slicer/Packer to pack up to 128 frames, slice sprite sheets to ZIP, and resize pixel art with no login or watermarks.
 - [Google Fonts](https://fonts.google.com) - Library of open-source web fonts with easy embedding.
 - [Iconify](https://iconify.design) - Framework providing over 100,000 open-source vector icons from many sets.
 - [Khatly.com](https://khatly.com) - Arabic calligraphy generator with full diacritics and multiple traditional typefaces.
