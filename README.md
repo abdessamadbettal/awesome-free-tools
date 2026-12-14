@@ -16,6 +16,7 @@
 ## Development Utilities
 
 - [Apikey.tools](https://apikey.tools) - A 64-tool suite for generating, inspecting, and managing API keys, tokens, and secrets. Features CSPRNG key generation, interactive JWT/HMAC debugging, secret scanning, and automated output formatting for `.env` and Kubernetes configuration files.
+- [AutoCat](https://autocatsol.com) - A free 176-tool workbench for Solana and everyday developer tasks. The developer tools run in the browser (JWT and checksum verification, regex testing, JSON and CSV conversion, SQL formatting), alongside token pages that read public chain data, with no wallet connection and no sign-up.
 - [Arabizi.io](https://arabizi.io) — Free, browser-based Arabic keyboard with real-time phonetic transliteration. Instantly converts Latin-script (Arabizi numbers/letters) into Arabic characters entirely client-side.
 - [Codeshot.io](https://codeshot.io) — Turn code, logs, and terminal sessions into beautiful, syntax-highlighted pictures. Supports 18+ programming languages, custom themes, premium fonts, and high-res PNG/SVG export with zero watermarks.
 - [DBDiagram.io](https://dbdiagram.io) - Tool for drawing database entity-relationship diagrams from a text syntax.
