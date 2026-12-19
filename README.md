@@ -54,6 +54,7 @@ Each section is sorted alphabetically. Every entry is reviewed against the [incl
 - [Penpot](https://penpot.app) - Open-source design and prototyping platform for teams.
 - [Photopea](https://www.photopea.com) - Browser-based image editor that opens PSD, AI, and Sketch files.
 - [Realtime Colors](https://realtimecolors.com) - Preview color palettes and typography on a live sample layout.
+- [SnapShrink](https://snapshrinktools.com) - Batch compress, convert, resize, crop, make PNG-to-ICO favicons and strip EXIF in the browser; up to 60 files, no upload.
 - [Tailwind UI Colors](https://uicolors.app) - Generate Tailwind CSS color scales from a single hex value.
 - [Unsplash](https://unsplash.com) - Library of freely usable high-resolution photographs.
 
