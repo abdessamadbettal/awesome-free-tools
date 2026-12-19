@@ -51,6 +51,7 @@ Each section is sorted alphabetically. Every entry is reviewed against the [incl
 - [Iconify](https://iconify.design) - Over 100,000 open-source vector icons from many sets behind one API.
 - [Khatly.com](https://khatly.com) - Arabic calligraphy generator with full diacritics and multiple traditional typefaces.
 - [Lucide](https://lucide.dev) - Open-source icon set with a consistent stroke style.
+- [Offline GIF Editor](https://offlinegifeditor.com/) - 100% browser-local GIF, WebP, and APNG editor with 35+ tools, zero server uploads, zero watermarks, and no signup.
 - [Penpot](https://penpot.app) - Open-source design and prototyping platform for teams.
 - [Photopea](https://www.photopea.com) - Browser-based image editor that opens PSD, AI, and Sketch files.
 - [Realtime Colors](https://realtimecolors.com) - Preview color palettes and typography on a live sample layout.
