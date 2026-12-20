@@ -67,6 +67,7 @@ Each section is sorted alphabetically. Every entry is reviewed against the [incl
 - [Excalidraw](https://excalidraw.com) - Virtual whiteboard for sketching diagrams with a hand-drawn style.
 - [Falah.io](https://falah.io) - Open-source Islamic toolkit: Quran explorer, prayer times, Hijri calendar, Qibla and Zakat.
 - [Obsidian](https://obsidian.md) - Markdown knowledge base that stores notes as local plain-text files.
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [Split.tools](https://split.tools) - Split images into grids, PDFs by page range, and audio or video into clips.
 - [Stirling PDF](https://stirlingpdf.io) - Open-source, self-hostable toolkit for PDF operations such as merge, split, and convert.
 - [Worldclock.tools](https://worldclock.tools) - Local time for any city, a cross-timezone meeting planner and time converters.
