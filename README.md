@@ -48,6 +48,7 @@ Each section is sorted alphabetically. Every entry is reviewed against the [incl
 - [Favicon.tools](https://favicon.tools) - Generate a full favicon set from an image, emoji or text, or audit a live site's icons.
 - [Fontsource](https://fontsource.org) - Open-source web fonts packaged as npm modules for self-hosting.
 - [Google Fonts](https://fonts.google.com) - Library of open-source web fonts with easy embedding.
+- [HeavyToolz Background Remover](https://heavytoolz.com/tools/background-remover) - Remove image backgrounds in the browser and download a transparent PNG.
 - [Iconify](https://iconify.design) - Over 100,000 open-source vector icons from many sets behind one API.
 - [Khatly.com](https://khatly.com) - Arabic calligraphy generator with full diacritics and multiple traditional typefaces.
 - [Lucide](https://lucide.dev) - Open-source icon set with a consistent stroke style.
