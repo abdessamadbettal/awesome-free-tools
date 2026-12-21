@@ -30,6 +30,7 @@ Each section is sorted alphabetically. Every entry is reviewed against the [incl
 - [DevToys](https://devtoys.app) - Offline desktop toolbox with encoders, formatters, and generators.
 - [Encrypt.tools](https://encrypt.tools) - In-browser AES-256, RSA/ECC/Ed25519 key generation, SHA/BLAKE hashing and JWT inspection.
 - [Faker.tools](https://faker.tools) - Seed-reproducible test data: names, addresses, valid card numbers, IBANs and database seeders.
+- [HackerMe](https://hackerme.ai/) - Scans a website from the outside and explains findings and fixes in plain language.
 - [Hoppscotch](https://hoppscotch.io) - Open-source, in-browser API client for REST, GraphQL, and WebSocket requests.
 - [Insomnia](https://insomnia.rest) - Open-source API client for REST, GraphQL, and gRPC requests.
 - [IT-Tools](https://it-tools.tech) - Open-source, self-hostable collection of everyday developer utilities.
