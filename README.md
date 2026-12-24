@@ -69,6 +69,7 @@ Each section is sorted alphabetically. Every entry is reviewed against the [incl
 - [Obsidian](https://obsidian.md) - Markdown knowledge base that stores notes as local plain-text files.
 - [Split.tools](https://split.tools) - Split images into grids, PDFs by page range, and audio or video into clips.
 - [Stirling PDF](https://stirlingpdf.io) - Open-source, self-hostable toolkit for PDF operations such as merge, split, and convert.
+- [Stripe Fee Calculator](https://plandalf.com/tools/stripe-fee-calculator) - Works out the Stripe fee and payout on a sale, or the price to charge to receive a set amount.
 - [Worldclock.tools](https://worldclock.tools) - Local time for any city, a cross-timezone meeting planner and time converters.
 
 ## Hosting and Deployment
