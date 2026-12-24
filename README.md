@@ -47,6 +47,7 @@ Each section is sorted alphabetically. Every entry is reviewed against the [incl
 - [Coolors](https://coolors.co) - Color palette generator with quick iteration and export.
 - [Favicon.tools](https://favicon.tools) - Generate a full favicon set from an image, emoji or text, or audit a live site's icons.
 - [Fontsource](https://fontsource.org) - Open-source web fonts packaged as npm modules for self-hosting.
+- [HtmlDrag](https://htmldrag.com/editors/online-wysiwyg-html-editor) - Browser-based visual WYSIWYG HTML editor and 100+ free, no-signup web and email HTML utilities.
 - [Google Fonts](https://fonts.google.com) - Library of open-source web fonts with easy embedding.
 - [Iconify](https://iconify.design) - Over 100,000 open-source vector icons from many sets behind one API.
 - [Khatly.com](https://khatly.com) - Arabic calligraphy generator with full diacritics and multiple traditional typefaces.
