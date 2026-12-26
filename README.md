@@ -38,6 +38,7 @@ Each section is sorted alphabetically. Every entry is reviewed against the [incl
 - [Regex101](https://regex101.com) - Build, test, and debug regular expressions.
 - [Slug.tools](https://slug.tools) - Slugifier, bulk CSV slugs, UTM builder, URL parser and SERP preview.
 - [Slugme.io](https://slugme.io) - Client-side URL slug generator that handles accents and Arabic, French and Spanish text.
+- [Tools360Pro](https://tools360pro.com/tools/schema-markup-generator.html) - Free browser tools for developers and everyday tasks, including schema markup, JSON, Base64 and image utilities, without sign-up.
 - [Transform.tools](https://transform.tools) - Convert between formats such as JSON to TypeScript and SVG to React.
 
 ## Design and UI/UX
