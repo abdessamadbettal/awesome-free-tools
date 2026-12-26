@@ -23,6 +23,7 @@ Each section is sorted alphabetically. Every entry is reviewed against the [incl
 ## Development Utilities
 
 - [Apikey.tools](https://apikey.tools) - Generate API keys and secrets, debug JWT/HMAC, and export `.env` or Kubernetes config.
+- [BestJSON](https://bestjson.com/) - Format and minify JSON locally while preserving original number tokens.
 - [Codeshot.io](https://codeshot.io) - Turn code, logs and terminal sessions into syntax-highlighted PNG/SVG images.
 - [CyberChef](https://gchq.github.io/CyberChef/) - Open-source web app for encoding, encryption, compression, and data analysis.
 - [DBDiagram.io](https://dbdiagram.io) - Draw database entity-relationship diagrams from a text syntax.
