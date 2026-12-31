@@ -53,6 +53,7 @@ Each section is sorted alphabetically. Every entry is reviewed against the [incl
 - [Lucide](https://lucide.dev) - Open-source icon set with a consistent stroke style.
 - [Penpot](https://penpot.app) - Open-source design and prototyping platform for teams.
 - [Photopea](https://www.photopea.com) - Browser-based image editor that opens PSD, AI, and Sketch files.
+- [TurnImageInto](https://turnimageinto.com) - Browser-only HTML5 Canvas image converters (transparent PNG, pixel art, cross-stitch DMC patterns, silhouette, ASCII art, photo grid) with zero uploads or login.
 - [Realtime Colors](https://realtimecolors.com) - Preview color palettes and typography on a live sample layout.
 - [Tailwind UI Colors](https://uicolors.app) - Generate Tailwind CSS color scales from a single hex value.
 - [Unsplash](https://unsplash.com) - Library of freely usable high-resolution photographs.
